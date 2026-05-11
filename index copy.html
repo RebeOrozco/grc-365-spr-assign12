@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+<link 
+	href="https://fonts.googleapis.com/css2?family=Rubik+Burned&display=swap" rel="stylesheet"> 
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Candara;
+        src: url("Candara.ttf");
+    } h1 {
+        font: 48pt/1.4em Rubik Burned;
+        text-align: center;
+        text-shadow: 1px 2px 3px pink;
+        margin: 24px 0;
+	} #banner {
+		width: 100%;	
+    } #textbox {
+        width: 1024px;
+        height: 928px;
+        margin: 0 auto;
+        background:  lavenderblush;
+        box-shadow: 2px 3px 6px gainsboro;
+        border: 1px solid gainsboro;
+		display: flex;
+		justify-content: center;
+		align-items: flex-start;
+    } figure {
+        margin: 24px;
+    } img, .zoom {
+        width: 200px;
+        height: 200px;
+        border: 1px solid gray;
+        box-shadow: 2px 3px 6px gray;
+        transition: transform 0.5s;
+    } figcaption {
+        font: 12pt/1.4em Candara;
+        margin-top: 3px;
+    } .zoom {
+        background: url("btsconcertposter.lowres.jpg");
+        background-size: 100%;
+        background-position: center;
+    } img:hover {
+        transform: scale(1.03);
+        transition: transform 0.5s;
+    } .zoom:hover {
+        background-size: 105%;
+        transition: background-size 0.5s;
+    } button {
+        width: 120px;
+        height: 40px;
+        background: hotpink;
+        grid-area: 1/1/2/4;
+        border: 1px solid #63A4AA;
+        border-radius: 6px;
+        margin: 12px 0 0 40px;
+        cursor: pointer;
+    } button:hover {
+        background: #FC8B48;
+    }
+</style>
+</head>
+
+<body>
+	<img id= "banner" src="btsheader.jpg" width="5800" height="300" alt=""/>
+    <h1>Portfolio</h1>
+    <div id="textbox">
+        <!-- Leaves photo -->
+	<button onClick="toggleAllDetails()">Open/Close Captions</button>
+    <figure>
+		<a href="magazine proj3-grc250_cover copy.jpg"> 
+    <img src="magazine proj3-grc250_cover copy.jpg" alt="Image 1"></a>
+    <details>
+    <summary>So What Magazine Cover</summary>
+   	This was a cover I create on Adobe Illustrator and Photoshop for my made up Magazine company with Kpop Idol Felix as the cover model. 
+    </details>
+    </figure>
+
+    <figure>
+			<a href="btsconcertposter copy.jpg"> 
+			<img src="btsconcertposter copy.jpg" alt="Image 1"></a>
+    <details>
+    <summary>BTS PTD Tour Poster</summary>
+   	This was a tour promotion poster that I made on Adobe Illustrator and Photoshop based on BTS's limited 3 city tour they did from 2021-2022.  
+    </details>
+    </figure>
+		
+    <figure>
+		<a href="voidposter.jpeg">
+		<img src="voidposter.jpeg" alt="Image 1"></a>
+    <details>
+    <summary>The Void Tour Poster</summary>
+   	This was another tour promotion poster I created on Adobe Illustrator and Photoshop for my made up alternative rock band.
+    </details>
+    </figure>
+<script lang="javascript">
+function toggleAllDetails() {
+  const allDetails = document.querySelectorAll('details');
+  allDetails.forEach(detailsElement => {
+
+    if (detailsElement.hasAttribute('open')) {
+      detailsElement.removeAttribute('open');
+    } else {
+      detailsElement.setAttribute('open', true);
+    }
+  });
+}
+</script>
+		
+    </div>
+</body>
+</html>
